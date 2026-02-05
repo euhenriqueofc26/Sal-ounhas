@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manicure & Nail Design | Sua Marca</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    
+    <style>
+        :root {
+            --primary-color: #d4a373; /* Tom Nude Elegante */
+            --accent-color: #faedcd;
+            --text-dark: #1f2937;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fffafb;
+            color: var(--text-dark);
+            scroll-behavior: smooth;
+            
+        }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .btn-primary { background-color: var(--primary-color); color: white; }
+        .text-primary { color: var(--primary-color); }
+        section { scroll-margin-top: 80px; }
+        
+        #qrcode img {
+            margin: 0 auto;
+            border: 4px solid white;
+            padding: 5px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- NAVEGAÇÃO -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-rose-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-serif font-bold tracking-widest text-primary uppercase">Studio'S Paula</h1>
+            
+            <div class="space-x-6 hidden md:flex text-[10px] uppercase font-bold tracking-widest">
+                <a href="#inicio" class="hover:text-primary transition">Início</a>
+                <a href="#servicos" class="hover:text-primary transition">Serviços</a>
+                <a href="#sobre" class="hover:text-primary transition">Sobre</a>
+                <a href="#contato" class="hover:text-primary transition">Contato</a>
+            </div>
+            
+            <a href="https://wa.me/5511948746767" class="btn-primary px-4 py-2 rounded-full text-[10px] uppercase font-bold tracking-widest shadow-md">Agendar</a>
+        </div>
+    </nav>
+
+    <!-- INÍCIO (HERO) -->
+    <header id="inicio" class="relative h-[90vh] flex items-center justify-center text-center px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&q=80&w=1600" alt="Mãos bem cuidadas" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-b from-rose-50/50 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-2xl">
+            <span class="text-primary uppercase tracking-[0.3em] text-xs font-bold mb-4 block">Estética e Cuidado</span>
+            <h2 class="text-5xl md:text-7xl font-serif mb-6 italic text-gray-800">Sua melhor versão começa pelas mãos.</h2>
+            <p class="text-gray-600 mb-8 text-lg font-light">Especialista em unhas de fibra, gel e esmaltação em gel com acabamento impecável.</p>
+            <a href="#servicos" class="inline-block border-b-2 border-primary pb-2 font-bold uppercase text-[10px] tracking-[0.2em] hover:text-primary transition">Ver Tabela de Preços</a>
+        </div>
+    </header>
+
+    <!-- SERVIÇOS / TABELA -->
+    <section id="servicos" class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-serif italic mb-2">Meus Serviços</h2>
+            <p class="text-gray-400 text-sm uppercase tracking-widest">Qualidade e Biossegurança</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Item 1 -->
+            <div class="flex justify-between items-center border-b border-rose-100 pb-4">
+                <div>
+                    <h3 class="font-bold text-gray-700">Pé e Mão Simples</h3>
+                    <p class="text-xs text-gray-400">Cutilagem e esmaltação tradicional</p>
+                </div>
+                <span class="font-serif text-primary font-bold">R$ 50,00</span>
+            </div>
+            <!-- Item 2 -->
+            <div class="flex justify-between items-center border-b border-rose-100 pb-4">
+                <div>
+                    <h3 class="font-bold text-gray-700">Alongamento em Fibra</h3>
+                    <p class="text-xs text-gray-400">Incluso esmaltação simples</p>
+                </div>
+                <span class="font-serif text-primary font-bold">R$ 150,00</span>
+            </div>
+            <!-- Item 3 -->
+            <div class="flex justify-between items-center border-b border-rose-100 pb-4">
+                <div>
+                    <h3 class="font-bold text-gray-700">Banho de Gel</h3>
+                    <p class="text-xs text-gray-400">Fortalecimento da unha natural</p>
+                </div>
+                <span class="font-serif text-primary font-bold">R$ 90,00</span>
+            </div>
+            <!-- Item 4 -->
+            <div class="flex justify-between items-center border-b border-rose-100 pb-4">
+                <div>
+                    <h3 class="font-bold text-gray-700">Nail Art (por unha)</h3>
+                    <p class="text-xs text-gray-400">Desenhos, pedrarias ou francesinha</p>
+                </div>
+                <span class="font-serif text-primary font-bold">A partir R$ 5,00</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE / DIFERENCIAIS -->
+    <section id="sobre" class="py-24 bg-rose-50/30 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <i data-lucide="heart" class="w-8 h-8 mx-auto mb-6 text-rose-300"></i>
+            <h2 class="text-3xl font-serif italic mb-8">Por que me escolher?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="space-y-3">
+                    <h4 class="font-bold uppercase text-[10px] tracking-widest">Materiais Esterilizados</h4>
+                    <p class="text-xs text-gray-500">Uso rigoroso de autoclave para sua total segurança.</p>
+                </div>
+                <div class="space-y-3">
+                    <h4 class="font-bold uppercase text-[10px] tracking-widest">Produtos Premium</h4>
+                    <p class="text-xs text-gray-500">Trabalho apenas com as melhores marcas do mercado.</p>
+                </div>
+                <div class="space-y-3">
+                    <h4 class="font-bold uppercase text-[10px] tracking-widest">Durabilidade</h4>
+                    <p class="text-xs text-gray-500">Técnicas avançadas para unhas impecáveis por mais tempo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO E QR CODE -->
+    <section id="contato" class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="bg-white p-12 shadow-sm border border-rose-50 rounded-lg flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 space-y-6 text-center md:text-left">
+                <h2 class="text-3xl font-serif italic">Vamos agendar seu horário?</h2>
+                <p class="text-gray-500">Atendimento personalizado com hora marcada.</p>
+                
+                <div class="flex flex-col gap-4">
+                    <a href="https://wa.me/5511948746767" class="flex items-center justify-center md:justify-start gap-3 text-primary font-bold group">
+                        <i data-lucide="phone"></i>
+                        <span>(11) 999999999</span>
+                    </a>
+                    <div class="flex items-center justify-center md:justify-start gap-3 text-gray-400 italic text-sm">
+                        <i data-lucide="map-pin"></i>
+                        <span>Rua das Flores, 123 - Bairro Esperança</span>
+                    </div>
+                </div>
+
+                <!-- QR CODE AUTOMÁTICO -->
+                <div class="pt-8 border-t border-rose-50">
+                    <p class="text-[10px] uppercase font-bold text-gray-400 mb-4 tracking-widest italic">Aponte a câmera para salvar o contato</p>
+                    <div id="qrcode" class="inline-block"></div>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 w-full">
+                <div class="aspect-square bg-rose-50 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&q=80&w=800" alt="Manicure trabalhando" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-400 text-[9px] uppercase tracking-[0.4em]">
+        <p>&copy; 2024 Manicure Design - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        window.onload = function() {
+            var currentUrl = window.location.href;
+            new QRCode(document.getElementById("qrcode"), {
+                text: currentUrl,
+                width: 120,
+                height: 120,
+                colorDark : "#d4a373",
+                colorLight : "#ffffff",
+                correctLevel : QRCode.CorrectLevel.H
+            });
+        };
+    </script>
+</body>
+</html>
